@@ -1,0 +1,105 @@
+yandex-disk/100mgh.txt
+yandex-disk/12mgh.txt
+yandex-disk/17998.txt
+yandex-disk/17999.txt
+yandex-disk/18000.txt
+yandex-disk/18001.txt
+yandex-disk/18002.txt
+yandex-disk/18003.txt
+yandex-disk/18004.txt
+yandex-disk/20 004 006.txt
+yandex-disk/21 004 006.txt
+yandex-disk/21 ггц.100мгц.txt
+yandex-disk/21ггц,12мгц,ша2,20840-20856,20990-21010.txt
+yandex-disk/21 ггц.50мгц.txt
+yandex-disk/21ггц,8мгц,ша1,20846-20854,20996-21008.txt
+yandex-disk/3/чувст 23 дб 1000мс(2).txt
+yandex-disk/3/чувст 23 дб 1000мс.txt
+yandex-disk/3/чувст 24 дб 4000мс(2).txt
+yandex-disk/correlyator FMC   2017.rar
+yandex-disk/vkr_orlov.docx
+yandex-disk/гш2/гш dd 18 ггц , 8мгц.txt
+yandex-disk/гш2/гш dd 19 ггц , 100 мгц.txt
+yandex-disk/гш2/гш dd 19 ггц , 8 мгц.txt
+yandex-disk/гш2/гш кор функия 19 ггц , 100 мгц.txt
+yandex-disk/гш2/гш кор функия 19 ггц , 12 мгц.txt
+yandex-disk/гш2/гш кор функия 19 ггц , 50 мгц.txt
+yandex-disk/гш2/гш кор функия 19 ггц , 8 мгц.txt
+yandex-disk/гш2/гш кор функия 20 ггц ,задеожеп 3 шпг1 100 мгц.txt
+yandex-disk/гш2/гш кор функия 20 ггц ,задеожеп 3 шпг1 12 мгц.txt
+yandex-disk/гш2/гш кор функия 20 ггц ,задеожеп 3 шпг1 50 мгц.txt
+yandex-disk/гш2/гш кор функия 20 ггц ,задеожеп 3 шпг1 8мгц.txt
+yandex-disk/гш/гш dd 18 ггц , 100 мгц.txt
+yandex-disk/гш/гш кор функия 18 ггц , 100 мгц.txt
+yandex-disk/гш/гш кор функия 18 ггц , 12 мгц.txt
+yandex-disk/гш/гш кор функия 18 ггц , 50 мгц.txt
+yandex-disk/гш/гш кор функия 18 ггц , 8 мгц.txt
+yandex-disk/динам диап 2.txt
+yandex-disk/динам диап 3.txt
+yandex-disk/инам диап.txt
+yandex-disk/корнкция 19ггц,с83.txt
+yandex-disk/корнкция 20ггц,.txt
+yandex-disk/корнкция 21ггц, с100.txt
+yandex-disk/корр функция гш /20 ггц гш 100 игрик.txt
+yandex-disk/корр функция гш /20 ггц гш 100 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 100 игрк.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 100 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 12 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 12 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 50 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 50 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 8 игнрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 18 8 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 100 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 100 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 12 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 12 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 50 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 50 икс.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 8 игрик.txt
+yandex-disk/корр функция гш /гш кор рфункция 19 8 икс.txt
+yandex-disk/литра диплом 2/abbrev.djvu
+yandex-disk/литра диплом 2/chapter10.djvu
+yandex-disk/литра диплом 2/chapter11.djvu
+yandex-disk/литра диплом 2/chapter12.djvu
+yandex-disk/литра диплом 2/chapter1.djvu
+yandex-disk/литра диплом 2/chapter2.djvu
+yandex-disk/литра диплом 2/chapter3.djvu
+yandex-disk/литра диплом 2/chapter4.djvu
+yandex-disk/литра диплом 2/chapter5.djvu
+yandex-disk/литра диплом 2/chapter6.djvu
+yandex-disk/литра диплом 2/chapter7.djvu
+yandex-disk/литра диплом 2/chapter8.djvu
+yandex-disk/литра диплом 2/chapter9.djvu
+yandex-disk/литра диплом 2/content.djvu
+yandex-disk/литра диплом 2/preface.djvu
+yandex-disk/литра диплом 2/references.djvu
+yandex-disk/литра диплом 2/Радиоголография_сборка_июнь 2022.doc
+yandex-disk/литра диплом/ВКР_правки_итог_8 мая.docx
+yandex-disk/литра диплом/глава из отчета.docx
+yandex-disk/литра диплом/курсовая  (1).docx
+yandex-disk/литра диплом/научная работа.doc
+yandex-disk/литра диплом/статья в ркс 2016 6_p54_0303.pdf
+yandex-disk/литра диплом/статья в ркс 2016 7_p41_0304.pdf
+yandex-disk/литра диплом/статья в ркс 2019 3_p23_0603.pdf
+yandex-disk/модул/дин диап.png
+yandex-disk/модул/диск1000 дец 10.png
+yandex-disk/модул/диск1000 дец 16.png
+yandex-disk/модул/диск 1000 дец 20.png
+yandex-disk/модул/диск 1000 дец 32.png
+yandex-disk/модул/диск 1000_дец 4.png
+yandex-disk/модул/диск1000 дец 8.png
+yandex-disk/модул/диск4000 дец 4.png
+yandex-disk/модул/дискретизация-4000_децимация10.png
+yandex-disk/модул/дискретизация-4000,децимация-16.png
+yandex-disk/модул/дискретизация-4000,децимация-20.png
+yandex-disk/модул/дискретизация-4000,децимация-32.png
+yandex-disk/модул/дискретизация-4000_децимация-8.png
+yandex-disk/чувст/чувст 100 10дб.txt
+yandex-disk/чувст/чувст 100 20дб.txt
+yandex-disk/чувст/чувст 100 30дб.txt
+yandex-disk/чувст/чувст 8 0дб.txt
+yandex-disk/чувст/чувст 8 10дб.txt
+yandex-disk/чувст/чувст 8 20дб.txt
+yandex-disk/чувст/чувст 8 30дб.txt
+yandex-disk/чувст/чувст.txt
