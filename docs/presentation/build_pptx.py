@@ -17,9 +17,9 @@ TITLE_FULL = (
     "АНТЕНН КОСМИЧЕСКОЙ СВЯЗИ"
 )
 
-# Sample is 4:3 — 10" × 7.5"
+# Widescreen 16:9 — fills modern screens in slideshow
 prs = Presentation()
-prs.slide_width = Inches(10)
+prs.slide_width = Inches(13.333333)
 prs.slide_height = Inches(7.5)
 
 # Theme-like colors from sample
@@ -48,7 +48,7 @@ def run(p, text, size=18, bold=False, color=BLACK, align=None):
 
 
 def add_page(slide, n):
-    tb = slide.shapes.add_textbox(Inches(9.0), Inches(7.05), Inches(0.8), Inches(0.35))
+    tb = slide.shapes.add_textbox(Inches(12.2), Inches(7.05), Inches(0.9), Inches(0.35))
     p = tb.text_frame.paragraphs[0]
     p.alignment = PP_ALIGN.RIGHT
     run(p, str(n), 14, False, GRAY)
@@ -56,7 +56,7 @@ def add_page(slide, n):
 
 def add_title(slide, text, size=28):
     """Top title like sample 'Заголовок и объект'."""
-    tb = slide.shapes.add_textbox(Inches(0.45), Inches(0.15), Inches(9.1), Inches(0.95))
+    tb = slide.shapes.add_textbox(Inches(0.45), Inches(0.15), Inches(12.4), Inches(0.95))
     tf = tb.text_frame
     tf.word_wrap = True
     p = tf.paragraphs[0]
@@ -111,7 +111,7 @@ def caption(slide, left, top, width, text, size=11):
 # ========== 1. Титульный (как в образце) ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 # institution header
-tb = s.shapes.add_textbox(Inches(0.4), Inches(0.25), Inches(9.2), Inches(1.15))
+tb = s.shapes.add_textbox(Inches(0.4), Inches(0.25), Inches(12.4), Inches(1.15))
 tf = tb.text_frame
 tf.word_wrap = True
 p = tf.paragraphs[0]
@@ -136,12 +136,12 @@ p = tf.add_paragraph()
 p.alignment = PP_ALIGN.CENTER
 run(p, "Радиофизический факультет", 12, False, DARK)
 
-tb = s.shapes.add_textbox(Inches(0.5), Inches(1.7), Inches(9.0), Inches(0.4))
+tb = s.shapes.add_textbox(Inches(0.5), Inches(1.7), Inches(12.2), Inches(0.4))
 p = tb.text_frame.paragraphs[0]
 p.alignment = PP_ALIGN.CENTER
 run(p, "ВЫПУСКНАЯ КВАЛИФИКАЦИОННАЯ РАБОТА", 18, True, BLUE)
 
-tb = s.shapes.add_textbox(Inches(0.5), Inches(2.25), Inches(9.0), Inches(2.0))
+tb = s.shapes.add_textbox(Inches(0.5), Inches(2.25), Inches(12.2), Inches(2.0))
 tf = tb.text_frame
 tf.word_wrap = True
 p = tf.paragraphs[0]
@@ -167,7 +167,7 @@ for line in lines:
     p.alignment = PP_ALIGN.CENTER
     run(p, line if line else " ", 14, False, DARK)
 
-tb = s.shapes.add_textbox(Inches(0.5), Inches(6.7), Inches(9.0), Inches(0.4))
+tb = s.shapes.add_textbox(Inches(0.5), Inches(6.7), Inches(12.2), Inches(0.4))
 p = tb.text_frame.paragraphs[0]
 p.alignment = PP_ALIGN.CENTER
 run(p, "Нижний Новгород, 2027", 16, False, DARK)
@@ -176,7 +176,7 @@ add_page(s, 1)
 # ========== 2. Актуальность ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 add_title(s, "Актуальность темы исследования", 26)
-tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(9.1), Inches(5.5))
+tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(12.3), Inches(5.5))
 para(
     tf,
     "Актуальность работы обусловлена проводимыми в настоящее время на отечественных наземных пунктах космической связи работами по модернизации действующих и созданию новых крупногабаритных антенн, предназначенных для обеспечения надёжной связи с космическими аппаратами, управления этими аппаратами, радиомониторинга окружающего космического пространства, а также решения некоторых других задач.",
@@ -218,7 +218,7 @@ add_page(s, 2)
 # ========== 3. Цель и задачи ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 add_title(s, "Цель и задачи исследования", 26)
-tf = add_body_box(s, Inches(0.4), Inches(1.2), Inches(9.2), Inches(5.7))
+tf = add_body_box(s, Inches(0.4), Inches(1.2), Inches(12.4), Inches(5.7))
 para(
     tf,
     "Цель выпускной квалификационной работы — исследование основных характеристик макетов модуляционного и корреляционного радиометров, разрабатываемых на кафедре распространения радиоволн и радиоастрономии ННГУ для измерений по сигналам внеземных источников излучения радиотехнических характеристик крупногабаритных антенн космической связи на пунктах их эксплуатации.",
@@ -260,7 +260,7 @@ add_page(s, 4)
 # ========== 5. Постановка / метод ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 add_title(s, "Постановка задачи: радиоастрономический метод", 22)
-tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(9.1), Inches(5.5))
+tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(12.3), Inches(5.5))
 para(
     tf,
     "Для измерения характеристик крупногабаритных антенн применяются радиоастрономические методы, в которых в качестве источников сигналов используются естественные внеземные радиоисточники (звёзды), а также передатчики, установленные на ИСЗ.",
@@ -405,7 +405,7 @@ fit_pic(s, os.path.join(ASSETS, "fig12.png"), Inches(0.25), Inches(1.2), Inches(
 fit_pic(s, os.path.join(ASSETS, "fig13.png"), Inches(5.1), Inches(1.2), Inches(4.7), Inches(3.5))
 caption(s, Inches(0.25), Inches(4.7), Inches(4.7), "Рис. 12. Отклонение от линейности", 11)
 caption(s, Inches(5.1), Inches(4.7), Inches(4.7), "Рис. 13. АЧХ: fs = 1000 МГц, D = 4", 11)
-tf = add_body_box(s, Inches(0.4), Inches(5.15), Inches(9.2), Inches(1.6))
+tf = add_body_box(s, Inches(0.4), Inches(5.15), Inches(12.4), Inches(1.6))
 para(
     tf,
     "Линейность ≈ 50 дБ по мощности (0…−50 дБ). Полоса управляется децимацией и fs (1000 и 4000 МГц); центр частоты перестраивается. Широкая полоса — слабые естественные источники; узкая — ствол ИСЗ.",
@@ -460,7 +460,7 @@ fit_pic(s, os.path.join(ASSETS, "fig30.png"), Inches(0.25), Inches(1.2), Inches(
 fit_pic(s, os.path.join(ASSETS, "fig35.png"), Inches(5.1), Inches(1.2), Inches(4.7), Inches(3.5))
 caption(s, Inches(0.25), Inches(4.7), Inches(4.7), "Рис. 30. Корреляционная функция, 19 ГГц", 11)
 caption(s, Inches(5.1), Inches(4.7), Inches(4.7), "Рис. 35. АЧХ, режим «8 МГц», 19 ГГц", 11)
-tf = add_body_box(s, Inches(0.4), Inches(5.15), Inches(9.2), Inches(1.6))
+tf = add_body_box(s, Inches(0.4), Inches(5.15), Inches(12.4), Inches(1.6))
 para(
     tf,
     "КФ по гармонике: амплитуда и фаза по задержке — основа радиоголографии. АЧХ в режимах 8 / 12 / 50 / 100 МГц; проверено подавление зеркального канала. ДД по ГСС и ГШ — контроль линейности квадратурного выхода.",
@@ -505,7 +505,7 @@ add_page(s, 13)
 # ========== 14. Выводы ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 add_title(s, "ВЫВОДЫ", 28)
-tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(9.1), Inches(5.5))
+tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(12.3), Inches(5.5))
 para(tf, "Модуляционный макет:", 16, True, 6, True, color=BLUE)
 for t in [
     "Подтверждена работа со сменным серийным конвертором Ka",
@@ -527,7 +527,7 @@ add_page(s, 14)
 # ========== 15. Заключение ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
 add_title(s, "Заключение", 28)
-tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(9.1), Inches(5.5))
+tf = add_body_box(s, Inches(0.45), Inches(1.25), Inches(12.3), Inches(5.5))
 para(
     tf,
     "Для крупногабаритных антенн Ka на штатной позиции практически единственный способ аттестации в дальней зоне — радиоастрономический метод.",
@@ -568,11 +568,11 @@ add_page(s, 15)
 
 # ========== 16. Благодарю (как в образце) ==========
 s = prs.slides.add_slide(prs.slide_layouts[6])
-tb = s.shapes.add_textbox(Inches(0.5), Inches(2.6), Inches(9.0), Inches(1.5))
+tb = s.shapes.add_textbox(Inches(0.5), Inches(2.6), Inches(12.2), Inches(1.5))
 p = tb.text_frame.paragraphs[0]
 p.alignment = PP_ALIGN.CENTER
 run(p, "Благодарю за внимание!", 40, True, BLUE)
-tb = s.shapes.add_textbox(Inches(0.5), Inches(4.3), Inches(9.0), Inches(1.0))
+tb = s.shapes.add_textbox(Inches(0.5), Inches(4.3), Inches(12.2), Inches(1.0))
 tf = tb.text_frame
 tf.word_wrap = True
 p = tf.paragraphs[0]
